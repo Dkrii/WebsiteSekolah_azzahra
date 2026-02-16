@@ -1,0 +1,42 @@
+:root {
+    --primary-50: 239, 246, 255;
+    --primary-100: 219, 234, 254;
+    --primary-200: 191, 219, 254;
+    --primary-300: 147, 197, 253;
+    --primary-400: 96, 165, 250;
+    --primary-500: 59, 130, 246; /* Main Blue */
+    --primary-600: 37, 99, 235;
+    --primary-700: 29, 78, 216;
+    --primary-800: 30, 64, 175;
+    --primary-900: 30, 58, 138;
+
+    --success-500: 31, 37, 86; /* Navy accent */
+}
+
+.filament-sidebar-item-active {
+    background-color: rgb(var(--primary-500)) !important;
+    border-radius: 0.5rem;
+}
+
+.filament-sidebar-brand {
+    color: rgb(var(--primary-500)) !important;
+}
+
+/* Custom Navy Button Accent */
+.filament-button-color-success {
+    background-color: #1f2556 !important; /* Navy */
+}
+
+.filament-button-color-success:hover {
+    background-color: #2b3475 !important; /* Navy hover */
+}
+
+/* Navbar accent */
+.filament-main-topbar {
+    border-bottom: 2px solid #1f2556 !important;
+}
+
+/* Sidebar accent */
+.filament-sidebar {
+    border-right: 1px solid rgb(var(--primary-200));
+}
